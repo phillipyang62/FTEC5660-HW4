@@ -2,9 +2,6 @@
 
 
 
-
-
-
 For pipeline, please find it in pipeline.jpg.
 
 generally my design includes two parts, first part is that process data from html and retrieval according to questions.table_to_text（）converts html tables to text，making index years and values in same line and Keep title and unit.
@@ -44,6 +41,8 @@ On the public test, converting tables to text in V1 raised the score from 27/60 
 
 
 Reflection：
+
+Ten years from now, everyone may have a powerful personal AI. I would still want to enjoy what that brings, and I would still want to be a producer, not only a consumer. I would use AI to make my own work, such as games and short films, and through that work say what I think.
 Learning to work with AI still matters. I want to keep meeting it directly: where it is strong, where it gets stuck, and how a person and a tool can work together instead of handing the whole task over. That habit of using the tool well should still count in a world of much stronger AI.
 
 I do not particularly want to be remembered, not even for productivity or a career. I would rather find some satisfaction and peace of mind.
@@ -55,3 +54,5 @@ One habit already seems valuable. Today's AI looks intelligent, but it still can
 From society's point of view, my value is still tied to the value of my labor. If that changes, people move from being treated as tools toward being treated as ends, which is Kant's formula. In ordinary life, and especially under capitalism, people are used as means and everyone has a price. A super-tool might, in the best case, push people to look again at the human being as an end. I will not try to fix a definition of myself, because I cannot find a stable anchor or coordinate system. If a superintelligence is ever recognized as a subject, that question will have a new answer.
 
 Starting tomorrow, I will cancel next month's ChatGPT subscription and subscribe to Gemini instead.
+
+
